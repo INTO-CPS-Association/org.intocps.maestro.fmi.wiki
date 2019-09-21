@@ -1,1 +1,1 @@
-# How to release
+See README.md
